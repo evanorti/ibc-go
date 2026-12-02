@@ -74,7 +74,7 @@ All unit tests should use the testing package. Please see the testing package [R
 
 ## Documentation
 
-- If you open a PR on ibc-go, it is mandatory to update the relevant documentation in `/docs`.
-- We lint the markdown files for documentation with [markdownlint-cli](https://github.com/igorshubovych/markdownlint-cli). Please run `make docs-lint` before pushing changes in the markdown files (you will need to have `markdownlint-cli` installed, so please follow the [installation instructions](https://github.com/igorshubovych/markdownlint-cli#installation)).
-- Generate the folder `docs/.vuepress/dist` with all the static files for the documentation site with `make build-docs`.
-- Run the documentation site locally with `make view-docs`.
+The documentation is not kept in this repository. It lives in [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go) and is published at [ibcprotocol.dev](https://ibcprotocol.dev/docs/ibc-go/latest/intro).
+
+- If a change on ibc-go needs a documentation update, open it in that repository. Link the two pull requests to each other so a reviewer can see both.
+- What remains under `docs/` is Architecture Decision Records, audit reports, these contributor guides, requirements specs and the swagger spec. Those are still changed here.
