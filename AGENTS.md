@@ -90,11 +90,12 @@ After the final edit, run the checks for the changed surface:
 - Non-minor work should link an accepted issue or specification. Architecture
   changes without an existing specification require an ADR under
   `docs/architecture/`.
-- Documentation is not kept in this repository. It lives in
-  [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go) and is published at
-  [ibcprotocol.dev](https://ibcprotocol.dev/docs/ibc-go/latest/intro); open documentation changes there, not under
-  `docs/`, which now holds only ADRs, audits, contributor guides,
-  requirements and the swagger spec.
+- Updating the relevant documentation is mandatory for user-visible, API,
+  or state-machine changes. Documentation is not kept in this repository: it
+  lives in [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go) and is
+  published at [ibcprotocol.dev](https://ibcprotocol.dev/docs/ibc-go/latest/intro). Open the documentation
+  change as a pull request there and link the two together; the change is not
+  complete until both are open.
 - Update the Unreleased changelog for user-visible, API, or
   state-machine changes. Include tests and godoc for new exported behavior.
 - Use Conventional Commits. Breaking changes use `type(api)!` or

@@ -59,7 +59,7 @@ Write commit messages in Conventional Commits form, for example fix(core): corre
 
 ## Documentation
 
-The ibc-go documentation is not kept in this repository. It lives in [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go) and is published at [ibcprotocol.dev](https://ibcprotocol.dev/docs/ibc-go/latest/intro). Open documentation changes there, so there is one source rather than two that drift.
+Updating the relevant documentation is mandatory for any change that alters behaviour, a public interface or how the software is used. The documentation is not kept in this repository: it lives in [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go) and is published at [ibcprotocol.dev](https://ibcprotocol.dev/docs/ibc-go/latest/intro). Open the documentation change as a PR there and link the two pull requests to each other. A change is not complete until both are open.
 
 What remains under `docs/` is not documentation pages: Architecture Decision Records, audit reports, contributor guides, requirements specs and the swagger spec. Those are still changed here.
 

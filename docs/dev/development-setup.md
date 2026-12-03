@@ -76,5 +76,5 @@ All unit tests should use the testing package. Please see the testing package [R
 
 The documentation is not kept in this repository. It lives in [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go) and is published at [ibcprotocol.dev](https://ibcprotocol.dev/docs/ibc-go/latest/intro).
 
-- If a change on ibc-go needs a documentation update, open it in that repository. Link the two pull requests to each other so a reviewer can see both.
+- Updating the relevant documentation is mandatory. Open that update as a PR in that repository and link the two pull requests to each other, so a reviewer can see both.
 - What remains under `docs/` is Architecture Decision Records, audit reports, these contributor guides, requirements specs and the swagger spec. Those are still changed here.
