@@ -7,12 +7,9 @@ The ibc-go documentation is no longer kept in this repository. It lives in
 published at
 [ibcprotocol.dev/docs/ibc-go/latest/intro](https://ibcprotocol.dev/docs/ibc-go/latest/intro).
 
-Documentation changes belong in that repository. A page edited here would be a
-second copy, and it would drift from the published one.
+Documentation changes belong in [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go).
 
-## What is still in this folder
-
-These are not documentation pages, which is why they stay with the code:
+## In this folder
 
 | Path | What it is |
 | ---- | ---------- |
