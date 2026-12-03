@@ -8,7 +8,7 @@ If the PR is not the result of an existing issue and it fixes a bug, please prov
 
 If possible, [tick the "Allow edits from maintainers" box](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork) when opening your PR from your fork of ibc-go. This allows us to directly make minor edits / refactors and speeds up the merging process.
 
-If you open a PR on ibc-go, it is mandatory to update the relevant documentation in `/docs`.
+The documentation is not kept in this repository. If a PR on ibc-go needs a documentation update, open it in [lfdt-ibc/ibc](https://github.com/lfdt-ibc/ibc/tree/main/docs/ibc-go) and link the two pull requests to each other.
 
 ## Pull request targeting
 
