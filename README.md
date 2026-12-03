@@ -33,9 +33,12 @@ IBC has an extensive list of applications, middleware, and tools, including rela
 
 ## Developer Community and Support
 
-The issue list of this repo is exclusively for bug reports and feature requests. We have active, helpful communities on Discord, Telegram, and Slack.
+The issue list of this repo is exclusively for bug reports and feature requests.
 
-**| Need Help? | Support & Community: [Talk to an Expert](https://cosmos.network/interest-form) - [Join the #Cosmos-tech Slack Channel](https://forms.gle/A8jawLgB8zuL1FN36) |**
+- [LFDT Discord](https://discord.com/invite/hyperledger) — general questions, interoperability requirements, and development discussion happen in [`#ibc-general`](https://discord.com/channels/905194001349627914/1572915031832531035). It is the best place to reach maintainers.
+- Community calls are monthly and open to anyone; maintainers hold issue triage every two weeks. Times and joining links are posted in the Discord.
+- [CONTRIBUTING.md](CONTRIBUTING.md) covers how to create issues and propose changes. [GOVERNANCE.md](GOVERNANCE.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) cover how decisions are made and what is expected of participants.
+- Visit the [Get involved](https://ibcprotocol.dev/get-involved) page for more info.
 
 ## Security
 
