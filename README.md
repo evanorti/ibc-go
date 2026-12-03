@@ -5,7 +5,7 @@
 [![GoDoc](https://godoc.org/github.com/lfdt-ibc/ibc-go?status.svg)](https://pkg.go.dev/github.com/lfdt-ibc/ibc-go?tab=doc)
 [![codecov](https://codecov.io/gh/lfdt-ibc/ibc-go/graph/badge.svg?token=bvveHATeIn)](https://codecov.io/gh/lfdt-ibc/ibc-go)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lfdt-ibc/ibc-go/badge)](https://scorecard.dev/viewer/?uri=github.com/lfdt-ibc/ibc-go)
-[![Discord](https://img.shields.io/discord/669268347736686612.svg)](https://discord.com/invite/interchain)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/GRyJTnZuC2)
 [![Imported by](https://sourcegraph.com/github.com/lfdt-ibc/ibc-go/-/badge.svg)](https://sourcegraph.com/github.com/lfdt-ibc/ibc-go?badge)
 ![Tests / Code Coverage Status](https://github.com/lfdt-ibc/ibc-go/workflows/Tests%20/%20Code%20Coverage/badge.svg)
 ![E2E Status](https://github.com/lfdt-ibc/ibc-go/workflows/Tests%20/%20E2E/badge.svg)
@@ -35,7 +35,7 @@ IBC has an extensive list of applications, middleware, and tools, including rela
 
 The issue list of this repo is exclusively for bug reports and feature requests.
 
-- [LFDT Discord](https://discord.com/invite/hyperledger) — general questions, interoperability requirements, and development discussion happen in [`#ibc-general`](https://discord.com/channels/905194001349627914/1572915031832531035). It is the best place to reach maintainers.
+- [IBC on the LFDT Discord](https://discord.gg/GRyJTnZuC2) — general questions, interoperability requirements, and development discussion happen in `#ibc-general`, which this link opens directly. It is the best place to reach maintainers.
 - Community calls are monthly and open to anyone; maintainers hold issue triage every two weeks. Times and joining links are posted in the Discord.
 - [CONTRIBUTING.md](CONTRIBUTING.md) covers how to create issues and propose changes. [GOVERNANCE.md](GOVERNANCE.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) cover how decisions are made and what is expected of participants.
 - Visit the [Get involved](https://ibcprotocol.dev/get-involved) page for more info.
